@@ -15,7 +15,7 @@ export function Footer(): HTMLElement {
       'div',
       { class: 'footer-inner' },
       h('span', { class: 'footer-note' }, t('footer.disclaimer')),
-      h('span', { class: 'footer-copy' }, COPYRIGHT),
+      h('a', { class: 'footer-copy', href: 'https://cappysoft.pl', target: '_blank', rel: 'noopener', style: 'color:inherit;text-decoration:none' }, COPYRIGHT),
     ),
   );
 }
