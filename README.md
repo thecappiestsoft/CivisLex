@@ -1,5 +1,7 @@
 # CivisLex — Interaktywny Asystent Prawno-Obywatelski
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CivisLex na CappySoft.pl](https://cappysoft.pl/2026/11/17/civislex/)
+
 Offline-first aplikacja edukacyjna do nauki prawa konstytucyjnego, administracyjnego, cywilnego i karnego w praktyce. Uczeń przechodzi quiz oparty na drzewie decyzyjnym, a potem przygotowuje gotowe pismo z podglądem na żywo, listą kontrolną wymogów formalnych i eksportem do PDF/TXT.
 
 © 2026 CappySoft.pl
