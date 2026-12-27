@@ -131,3 +131,7 @@ Szczegóły formatów: [`docs/ARCHITEKTURA.md`](docs/ARCHITEKTURA.md).
 ## Zastrzeżenie
 
 Program ma charakter edukacyjny. Wyciągi przepisów są częściowo skrócone, a teksty angielskie to robocze tłumaczenia — przed użyciem w praktyce sprawdź aktualny tekst jednolity w ISAP (isap.sejm.gov.pl). Wygenerowane pisma nie stanowią porady prawnej.
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
