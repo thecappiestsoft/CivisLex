@@ -14,12 +14,12 @@ Błędy WCAG w axe przed i po poprawkach: 54 → 0. Liczone łącznie na 16 ekra
 - [x] Klawisz Tab na ekranie startowym przechodzi przez 22 elementów i wraca na początek. Każdy ma nazwę (2.1.1, 2.1.2, 4.1.2)
 - [x] Ikony menu na telefonie mają nazwy, a pola dat i listy podpisy
 - [x] Zakładka „Panel nauczyciela” ma czytelny kontrast
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 4 ekrany. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Okna i komunikaty: test klawiatury ich nie objął.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy.
+- [ ] Okna: na sprawdzonych ekranach skrypt żadnego nie otworzył, więc zamykania klawiszem Esc nie potwierdził.
 
 ## Zgłaszanie problemów
 
