@@ -132,6 +132,12 @@ Szczegóły formatów: [`docs/ARCHITEKTURA.md`](docs/ARCHITEKTURA.md).
 
 Program ma charakter edukacyjny. Wyciągi przepisów są częściowo skrócone, a teksty angielskie to robocze tłumaczenia — przed użyciem w praktyce sprawdź aktualny tekst jednolity w ISAP (isap.sejm.gov.pl). Wygenerowane pisma nie stanowią porady prawnej.
 
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CivisLex/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
+
 ## Dostępność
 
 Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
